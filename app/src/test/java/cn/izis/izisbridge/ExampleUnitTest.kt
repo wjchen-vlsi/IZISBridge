@@ -1,4 +1,4 @@
-package com.example.izisbridge
+package cn.izis.izisbridge
 
 import org.junit.Test
 

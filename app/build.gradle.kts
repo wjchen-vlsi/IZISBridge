@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.izisbridge"
+    namespace = "cn.izis.izisbridge"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.izisbridge"
+        applicationId = "cn.izis.izisbridge"
         minSdk = 33
         targetSdk = 37
         versionCode = 1
